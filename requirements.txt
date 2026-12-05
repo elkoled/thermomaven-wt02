@@ -1,0 +1,3 @@
+bleak>=0.22
+# Python < 3.14 only (3.14+ ships compression.zstd in the stdlib):
+zstandard; python_version < "3.14"
